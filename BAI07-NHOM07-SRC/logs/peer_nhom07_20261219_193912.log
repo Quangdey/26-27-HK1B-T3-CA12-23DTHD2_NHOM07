@@ -1,0 +1,11 @@
+[2026-12-19 19:39:13.084] [INFO] [TCP] Khởi động TcpPeerService lắng nghe trên cổng TCP 6070 (Magic: G071)
+[2026-12-19 19:39:13.105] [INFO] [UDP] Khởi động PeerDiscoveryService trên cổng UDP 6071 (TCP=6070, IP=100.87.137.19, Magic=G071)
+[2026-12-19 19:39:28.433] [INFO] [CONFIG] Đã cấu hình UDP Registry Server: 100.87.137.19:6071
+[2026-12-19 19:39:44.520] [INFO] [CONFIG] Đã cấu hình UDP Registry Server: 100.87.137.19:6072
+[2026-12-19 19:40:16.116] [INFO] [DISCOVERY] Phát hiện thành viên mới: DESKTOP-ISAEQE6 (100.124.203.105:6070) qua UDP Registry
+[2026-12-19 19:40:24.546] [INFO] [TCP-GROUP] Đã gửi tin nhắn nhóm tới 1/1 thành viên.
+[2026-12-19 19:40:51.115] [WARN] [PEER-TIMEOUT] Quá 10 giây không nhận tín hiệu -> xóa thành viên: DESKTOP-ISAEQE6 (100.124.203.105:6070)
+[2026-12-19 19:40:52.033] [INFO] [REGISTRY] Bật UDP Registry Server tích hợp trên cổng 6071
+[2026-12-19 19:41:04.883] [INFO] [REGISTRY] Đã dừng UDP Registry Server.
+[2026-12-19 19:41:04.891] [INFO] [UDP] Đã dừng PeerDiscoveryService.
+[2026-12-19 19:41:04.894] [INFO] [TCP] Đã dừng TcpPeerService.

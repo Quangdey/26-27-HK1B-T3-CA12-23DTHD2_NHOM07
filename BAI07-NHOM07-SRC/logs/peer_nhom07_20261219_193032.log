@@ -1,0 +1,14 @@
+[2026-12-19 19:30:32.174] [INFO] [TCP] Khởi động TcpPeerService lắng nghe trên cổng TCP 6070 (Magic: G071)
+[2026-12-19 19:30:32.191] [ERROR] [STARTUP] Không mở được cổng UDP 6071: Address already in use: bind
+[2026-12-19 19:30:46.991] [INFO] [CONFIG] Đã tắt chế độ UDP Registry client.
+[2026-12-19 19:31:07.985] [INFO] [CONFIG] Cập nhật định danh cục bộ: DESKTOP-CONOCA1 / IP=100.87.137.19 (Private / Tailscale VPN (100.64.0.0/10))
+[2026-12-19 19:31:12.976] [INFO] [CONFIG] Đã tắt chế độ UDP Registry client.
+[2026-12-19 19:31:16.521] [INFO] [REGISTRY] Bật UDP Registry Server tích hợp trên cổng 6071
+[2026-12-19 19:31:21.425] [INFO] [CONFIG] Đã tắt chế độ UDP Registry client.
+[2026-12-19 19:33:00.256] [INFO] [CONFIG] Đã cấu hình UDP Registry Server: 100.87.137.19:6071
+[2026-12-19 19:34:58.257] [INFO] [CONFIG] Đã cấu hình UDP Registry Server: 100.87.137.19:6071
+[2026-12-19 19:35:22.160] [INFO] [CONFIG] Cập nhật định danh cục bộ: DESKTOP-CONOCA1 / IP=100.87.137.19 (Private / Tailscale VPN (100.64.0.0/10))
+[2026-12-19 19:35:26.889] [INFO] [CONFIG] Đã cấu hình UDP Registry Server: 100.87.137.19:6071
+[2026-12-19 19:35:42.881] [INFO] [CONFIG] Đã cấu hình UDP Registry Server: 100.87.137.19:6072
+[2026-12-19 19:36:12.201] [INFO] [CONFIG] Đã cấu hình UDP Registry Server: 100.87.137.19:6071
+[2026-12-19 19:37:53.552] [INFO] [TCP] Đã dừng TcpPeerService.

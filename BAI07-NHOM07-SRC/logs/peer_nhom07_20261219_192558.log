@@ -1,0 +1,8 @@
+[2026-12-19 19:25:59.174] [INFO] [TCP] Khởi động TcpPeerService lắng nghe trên cổng TCP 6070 (Magic: G071)
+[2026-12-19 19:25:59.215] [INFO] [UDP] Khởi động PeerDiscoveryService trên cổng UDP 6071 (TCP=6070, IP=100.87.137.19, Magic=G071)
+[2026-12-19 19:26:30.881] [INFO] [CONFIG] Đã tắt chế độ UDP Registry client.
+[2026-12-19 19:26:51.872] [INFO] [CONFIG] Đã tắt chế độ UDP Registry client.
+[2026-12-19 19:27:46.016] [INFO] [REGISTRY] Bật UDP Registry Server tích hợp trên cổng 6071
+[2026-12-19 19:27:56.600] [INFO] [CONFIG] Đã tắt chế độ UDP Registry client.
+[2026-12-19 19:28:15.608] [INFO] [REGISTRY] Tắt UDP Registry Server tích hợp trên cổng 6071
+[2026-12-19 19:28:24.221] [INFO] [REGISTRY-TIMEOUT] Xóa thành viên quá hạn >10s: DESKTOP-CONOCA1 (100.87.137.19)

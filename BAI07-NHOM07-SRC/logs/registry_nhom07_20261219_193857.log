@@ -1,0 +1,5 @@
+[2026-12-19 19:39:05.131] [INFO] [REGISTRY] Khởi động UDP Registry Server độc lập trên cổng 6072 (Magic: G071)
+[2026-12-19 19:39:44.530] [INFO] [REGISTRY] Đăng ký thành viên mới: DESKTOP-CONOCA1 (100.87.137.19:6070) từ endpoint 100.87.137.19:6071
+[2026-12-19 19:40:13.643] [INFO] [REGISTRY] Đăng ký thành viên mới: DESKTOP-ISAEQE6 (100.124.203.105:6070) từ endpoint 100.124.203.105:6071
+[2026-12-19 19:40:40.497] [INFO] [REGISTRY] Đã dừng UDP Registry Server.
+[2026-12-19 19:41:02.617] [INFO] [REGISTRY] Đã dừng UDP Registry Server.

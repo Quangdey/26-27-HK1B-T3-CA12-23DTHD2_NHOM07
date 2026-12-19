@@ -1,0 +1,5 @@
+[2026-12-19 18:16:18.617] [INFO] [TCP] Khởi động TcpPeerService lắng nghe trên cổng TCP 6070 (Magic: G071)
+[2026-12-19 18:16:18.629] [INFO] [UDP] Khởi động PeerDiscoveryService trên cổng UDP 6071 (TCP=6070, IP=100.124.203.105, Magic=G071)
+[2026-12-19 18:16:48.717] [INFO] [REGISTRY] Đã dừng UDP Registry Server.
+[2026-12-19 18:16:48.718] [INFO] [UDP] Đã dừng PeerDiscoveryService.
+[2026-12-19 18:16:48.718] [INFO] [TCP] Đã dừng TcpPeerService.
