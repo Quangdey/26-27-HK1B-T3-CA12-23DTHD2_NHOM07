@@ -1,0 +1,8 @@
+[2026-12-19 19:41:17.995] [INFO] [TCP] Khởi động TcpPeerService lắng nghe trên cổng TCP 6070 (Magic: G071)
+[2026-12-19 19:41:18.014] [ERROR] [STARTUP] Không mở được cổng UDP 6071: Address already in use: bind
+[2026-12-19 19:41:21.280] [INFO] [REGISTRY] Bật UDP Registry Server tích hợp trên cổng 6071
+[2026-12-19 19:41:38.745] [INFO] [CONFIG] Đã cấu hình UDP Registry Server: 100.87.137.19:6071
+[2026-12-19 19:41:56.265] [INFO] [CONFIG] Đã cấu hình UDP Registry Server: 100.87.137.19:6072
+[2026-12-19 19:42:04.032] [INFO] [CONFIG] Đã cấu hình UDP Registry Server: 100.87.137.19:6071
+[2026-12-19 19:42:26.241] [INFO] [CONFIG] Đã cấu hình UDP Registry Server: 100.87.137.19:6071
+[2026-12-19 19:42:32.073] [INFO] [TCP] Đã dừng TcpPeerService.

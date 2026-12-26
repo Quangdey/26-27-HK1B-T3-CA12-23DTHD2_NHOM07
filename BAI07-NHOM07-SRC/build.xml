@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="BAI07-NHOM07-BT01" default="default" basedir=".">
+    <description>BT01 - Nhom 07 - Ung dung chat nhom tu phat hien thanh vien (Java Swing + NetBeans)</description>
+    <import file="nbproject/build-impl.xml"/>
+</project>
