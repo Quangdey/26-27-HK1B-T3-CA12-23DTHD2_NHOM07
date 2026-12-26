@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="Bai03_Bai06" default="default" basedir=".">
+    <description>Builds, tests, and runs the project Bai03_Bai06 (BT03 - Nhom 07).</description>
+    <import file="nbproject/build-impl.xml"/>
+</project>
