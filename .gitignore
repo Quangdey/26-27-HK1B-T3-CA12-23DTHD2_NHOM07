@@ -1,0 +1,11 @@
+@"
+# NetBeans / Java
+build/
+dist/
+nbproject/private/
+*.class
+*.log
+
+# File nen
+*.zip
+"@ | Set-Content -Path .gitignore -Encoding ascii
